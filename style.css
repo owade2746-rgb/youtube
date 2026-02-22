@@ -1,0 +1,173 @@
+header{
+    display: flex;
+    padding: 10px 20px;
+    align-items: center;
+    position: fixed; /*rend le header fixe*/
+    width: 100%;
+    top: 0; 
+    background-color: rgb(45, 44, 44);
+}
+.divclien-header{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.recherche-barre{
+    display: flex;
+    width: 60%;
+    margin-left: 80px;
+}
+.recherche-barre input{
+width: 100%;
+padding: 8px;
+border-radius: 20px 20px;
+border: 1px solid  rgb(51, 47, 47);
+background:black ;
+color: white;
+}
+.recherche-barre button{
+padding: 8px 15px;
+border-radius: 20px 20px;
+border: 1px solid  rgb(12, 12, 12);
+background:rgb(32, 31, 31) ;
+color: white; 
+cursor: pointer;
+}
+.micro{
+background:rgb(10, 10, 10) ;
+border-radius: 50%;
+margin-left: 10px;
+justify-content: center;
+align-items: center;
+display: flex;
+width: 40px;
+height: 40px;
+color: white;
+}
+.atn-header{
+    display: flex;
+    gap: 15px;
+    margin-left: 60px;
+}
+.create-btn{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #272525;
+    padding: 8px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    color: white;
+}
+.create-btn i{
+    color: white;
+}
+.profile{
+width: 35px;
+height: 35px;
+border-radius:50%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-weight: bold;
+background:rgb(21, 174, 216) ;
+color: white;
+ 
+}
+.notification{
+    margin-top: 10px;
+}
+
+body{
+    background: #0f0f0f;
+    color: white;
+}
+.logo{
+    color:white;
+    font-weight: bold;
+    font-size: 20px;
+    margin-right: 10px;
+}
+.rouge{
+    background-color: red;
+    width: 30px;
+    margin-left: 10px;
+}
+.container{
+    display:flex;
+    margin-top:60px;
+}
+.bare{
+    width:200px;
+    padding:20px;
+    background: color #000;;
+}
+
+.bare nav ul{
+    list-style:none;
+}
+
+.bare nav ul li{
+    padding:12px 0;
+    cursor:pointer;
+    color: white;
+}
+.categories-content{
+    flex:1; /*important*/
+    padding:10px;
+}
+.categories{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+.sidebare ul{
+    padding: 0;
+}
+.sidebare li{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 0;
+    cursor: pointer;
+}
+ .categories button{
+    background:#272727;
+    border:none;
+    color:rgb(253, 252, 252);
+    padding:10px 15px;
+    border-radius:30px;
+    cursor:pointer;
+    white-space: nowrap;
+}
+
+.categories button.oumou{
+    background:white;
+    color:black;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.videos{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    flex-wrap: wrap; /*permet de passer a la ligne suivante*/
+}
+.videos video{
+    width: 100%;
+    border-radius: 10px;
+}
+.video-info{
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+}
+.video-info img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
